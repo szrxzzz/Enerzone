@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "compileCommands": "C:/Users/saras/Downloads/AegisAi-main/AegisAi-main/Backend/YOLO_Project/arduino_control/esp32_mqtt_control/compile_commands.json",
+            "cStandard": "gnu99",
+            "cppStandard": "gnu++11",
+            "compilerPath": "C:/Users/saras/.platformio/packages/toolchain-xtensa-esp32/bin/xtensa-esp32-elf-gcc.exe",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
