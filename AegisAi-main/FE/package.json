@@ -1,7 +1,7 @@
 {
   "name": "fe-dashboard",
   "version": "1.0.0",
-  "description": "AegisAI Dashboard - Energy and room management system",
+  "description": "Enerzone Dashboard - Energy and room management system",
   "main": "dashboard.js",
   "type": "module",
   "scripts": {

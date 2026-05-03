@@ -10,11 +10,11 @@ import {
 
 // --- MOCK DATA ---
 const energyData = [
-  { time: '00:00', legacy: 42, aegis: 18 },
-  { time: '06:00', legacy: 65, aegis: 35 },
-  { time: '12:00', legacy: 92, aegis: 31 },
-  { time: '18:00', legacy: 70, aegis: 30 },
-  { time: '23:59', legacy: 45, aegis: 20 },
+  { time: '00:00', legacy: 42, enerzone: 18 },
+  { time: '06:00', legacy: 65, enerzone: 35 },
+  { time: '12:00', legacy: 92, enerzone: 31 },
+  { time: '18:00', legacy: 70, enerzone: 30 },
+  { time: '23:59', legacy: 45, enerzone: 20 },
 ];
 
 export default function Dashboard() {
@@ -26,7 +26,7 @@ export default function Dashboard() {
       <aside className="w-64 bg-[#0a0e17] border-r border-slate-800 flex flex-col p-4">
         <div className="flex items-center gap-3 text-emerald-400 font-bold text-xl mb-10 px-2">
           <Shield className="fill-emerald-500/20" /> 
-          <div className="leading-tight">AegisAI<br/><span className="text-[10px] text-slate-500 uppercase tracking-widest font-medium">Energy Platform</span></div>
+          <div className="leading-tight">Enerzone<br/><span className="text-[10px] text-slate-500 uppercase tracking-widest font-medium">Energy Platform</span></div>
         </div>
         
         <nav className="space-y-2 flex-1">
@@ -110,7 +110,7 @@ function DashboardView() {
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={energyData}>
                 <defs>
-                  <linearGradient id="colorAegis" x1="0" y1="0" x2="0" y2="1">
+                  <linearGradient id="colorEnerzone" x1="0" y1="0" x2="0" y2="1">
                     <stop offset="5%" stopColor="#10b981" stopOpacity={0.3}/>
                     <stop offset="95%" stopColor="#10b981" stopOpacity={0}/>
                   </linearGradient>
@@ -120,7 +120,7 @@ function DashboardView() {
                 <YAxis stroke="#475569" fontSize={10} tickLine={false} axisLine={false} />
                 <Tooltip contentStyle={{ backgroundColor: '#0f172a', border: '1px solid #1e293b', borderRadius: '8px' }} />
                 <Area type="monotone" dataKey="legacy" stroke="#475569" fill="transparent" strokeWidth={2} />
-                <Area type="monotone" dataKey="aegis" stroke="#10b981" fill="url(#colorAegis)" strokeWidth={3} />
+                <Area type="monotone" dataKey="enerzone" stroke="#10b981" fill="url(#colorEnerzone)" strokeWidth={3} />
               </AreaChart>
             </ResponsiveContainer>
           </div>

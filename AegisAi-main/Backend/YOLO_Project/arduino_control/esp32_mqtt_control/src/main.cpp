@@ -20,9 +20,6 @@ const int pinQ4 = 19;
 const int btnQ3 = 26; // Button for Q3 toggle
 const int btnQ4 = 27; // Button for Q4 toggle
 
-// MQTT Configuration
-const char* mqtt_server = "broker.emqx.io";
-const int mqtt_port = 1883;
 
 // MQTT Topics
 const char* mqtt_topic_status = "aegis_ai_v8/quadrant_status";

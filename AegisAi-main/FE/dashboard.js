@@ -16,7 +16,7 @@ const Dashboard = () => {
       <div className="flex">
         <aside className="w-64 border-r border-slate-800 pr-8 hidden lg:block">
           <div className="flex items-center gap-2 mb-10 text-emerald-400 font-bold text-xl">
-            <Shield size={28} /> AegisAI
+            <Shield size={28} /> Enerzone
           </div>
           <nav className="space-y-4">
             <div className="p-3 bg-emerald-500/10 text-emerald-400 rounded-lg flex items-center gap-3">
